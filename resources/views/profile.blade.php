@@ -153,6 +153,6 @@
         <img id="certificate-modal-image" src="" alt="Preview sertifikat">
     </div>
 
-    <script src="{{ asset('js/preview.js') }}"></script>
+    <script src="{{ asset('js/preview.js') }}?v={{ filemtime(public_path('js/preview.js')) }}"></script>
 </body>
 </html>
